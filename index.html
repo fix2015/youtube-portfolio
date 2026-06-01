@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI YouTube Automation — 6 Channels, 970+ Videos, All Automated</title>
+  <meta name="description" content="We built 6 YouTube channels with 970+ videos and 142K+ views — all automated with Claude AI. Zero manual editing. We can build one for you too.">
+  <meta name="keywords" content="YouTube automation, AI video creation, Claude AI, automated YouTube channel, content creation">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-icon">&#9654;</span>
+        <span>AI Channels</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#channels">Channels</a></li>
+        <li><a href="#how-it-works">How It Works</a></li>
+        <li><a href="#dashboard">Live Stats</a></li>
+        <li><a href="#service">Services</a></li>
+        <li><a href="#contact" class="nav-cta">Get Started</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-content">
+      <div class="hero-badge">Powered by Claude AI &amp; Full Automation</div>
+      <h1>We Build <span class="gradient-text">Automated YouTube Channels</span> with AI</h1>
+      <p class="hero-subtitle">6 channels. 970+ videos. 142K+ views. All generated, rendered, and uploaded by automated pipelines. Zero manual editing.</p>
+
+      <div class="hero-stats" id="heroStats">
+        <div class="stat-card">
+          <div class="stat-number" data-target="6" data-key="channels">0</div>
+          <div class="stat-label">YouTube Channels</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number" data-target="972" data-key="videos">0</div>
+          <div class="stat-label">Videos Created</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number" data-target="142207" data-key="views">0</div>
+          <div class="stat-label">Total Views</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number" data-target="1064" data-key="subscribers">0</div>
+          <div class="stat-label">Subscribers</div>
+        </div>
+      </div>
+
+      <div class="hero-cta-group">
+        <a href="#channels" class="btn btn-primary">See Our Channels</a>
+        <a href="#service" class="btn btn-outline">Build Your Channel</a>
+      </div>
+
+      <div class="hero-updated" id="heroUpdated"></div>
+    </div>
+  </section>
+
+  <!-- Channels Section -->
+  <section class="section channels-section" id="channels">
+    <div class="container">
+      <div class="section-header">
+        <h2>Our <span class="gradient-text">Channels</span></h2>
+        <p>6 completely different niches — all powered by the same automation system</p>
+      </div>
+      <div class="channels-grid" id="channelsGrid">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works Section -->
+  <section class="section how-section" id="how-it-works">
+    <div class="container">
+      <div class="section-header">
+        <h2>How It <span class="gradient-text">Works</span></h2>
+        <p>Every channel follows the same 5-stage fully automated pipeline</p>
+      </div>
+
+      <div class="pipeline">
+        <div class="pipeline-step">
+          <div class="step-number">1</div>
+          <div class="step-icon">&#129302;</div>
+          <h3>Generate Topics</h3>
+          <p>Claude AI & GPT-4 generate topic ideas, scripts, titles, and tags. Output: structured JSON with all metadata.</p>
+        </div>
+        <div class="pipeline-connector"></div>
+        <div class="pipeline-step">
+          <div class="step-number">2</div>
+          <div class="step-icon">&#128247;</div>
+          <h3>Fetch Assets</h3>
+          <p>Automated image/photo/footage sourcing from Pexels, Pixabay, Wikimedia, Archive.org, or AI generation (DALL-E, Flux, GPT-image).</p>
+        </div>
+        <div class="pipeline-connector"></div>
+        <div class="pipeline-step">
+          <div class="step-number">3</div>
+          <div class="step-icon">&#127916;</div>
+          <h3>Render Video</h3>
+          <p>Playwright HTML-to-PNG frames or PIL pixel rendering. Procedural audio with edge-tts voiceover + generated music. FFmpeg final encode.</p>
+        </div>
+        <div class="pipeline-connector"></div>
+        <div class="pipeline-step">
+          <div class="step-number">4</div>
+          <div class="step-icon">&#128640;</div>
+          <h3>Upload & Schedule</h3>
+          <p>YouTube Data API v3 with OAuth2. Automated scheduling: 3-5 videos/day per channel. SEO titles, descriptions, tags, thumbnails.</p>
+        </div>
+        <div class="pipeline-connector"></div>
+        <div class="pipeline-step">
+          <div class="step-number">5</div>
+          <div class="step-icon">&#128200;</div>
+          <h3>Monitor & Optimize</h3>
+          <p>Analytics dashboard tracks all channels. Performance data feeds back into topic generation. Best formats get more content.</p>
+        </div>
+      </div>
+
+      <!-- Tech Stack -->
+      <div class="tech-stack">
+        <h3>The Tech Stack</h3>
+        <div class="tech-grid">
+          <div class="tech-item">
+            <div class="tech-icon">&#129504;</div>
+            <strong>AI Scripting</strong>
+            <span>Claude AI, GPT-4</span>
+          </div>
+          <div class="tech-item">
+            <div class="tech-icon">&#127912;</div>
+            <strong>Image Gen</strong>
+            <span>DALL-E 3, Flux 2 Pro, GPT-image-1</span>
+          </div>
+          <div class="tech-item">
+            <div class="tech-icon">&#128483;</div>
+            <strong>Text-to-Speech</strong>
+            <span>edge-tts (400+ voices, free)</span>
+          </div>
+          <div class="tech-item">
+            <div class="tech-icon">&#127909;</div>
+            <strong>Video Render</strong>
+            <span>Playwright + FFmpeg, PIL + FFmpeg</span>
+          </div>
+          <div class="tech-item">
+            <div class="tech-icon">&#127925;</div>
+            <strong>Audio</strong>
+            <span>Procedural WAV (no external files)</span>
+          </div>
+          <div class="tech-item">
+            <div class="tech-icon">&#9729;</div>
+            <strong>Upload</strong>
+            <span>YouTube Data API v3, OAuth2</span>
+          </div>
+          <div class="tech-item">
+            <div class="tech-icon">&#128202;</div>
+            <strong>Analytics</strong>
+            <span>Custom Python + JSON</span>
+          </div>
+          <div class="tech-item">
+            <div class="tech-icon">&#9881;</div>
+            <strong>Orchestration</strong>
+            <span>Bash + Python pipelines</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Claude Section -->
+      <div class="claude-section">
+        <div class="claude-card">
+          <h3>What Claude AI Does</h3>
+          <p>Claude is the brain behind the entire operation:</p>
+          <ul>
+            <li>Generates topic ideas based on niche research and trending content</li>
+            <li>Writes video scripts optimized for engagement (hooks, pacing, CTAs)</li>
+            <li>Creates SEO metadata (titles, descriptions, tags) for discoverability</li>
+            <li>Analyzes channel performance to identify what content works</li>
+            <li>Builds and maintains the entire automation codebase</li>
+            <li>This portfolio site itself was designed and built with Claude</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Live Dashboard Section -->
+  <section class="section dashboard-section" id="dashboard">
+    <div class="container">
+      <div class="section-header">
+        <h2>Live <span class="gradient-text">Stats Dashboard</span></h2>
+        <p>Real-time performance data across all 6 channels</p>
+      </div>
+
+      <div class="dashboard-summary" id="dashboardSummary">
+        <!-- Populated by JS -->
+      </div>
+
+      <div class="dashboard-grid" id="dashboardGrid">
+        <!-- Populated by JS -->
+      </div>
+
+      <div class="dashboard-chart">
+        <h3>Views by Channel</h3>
+        <div class="chart-container" id="viewsChart"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Service Section -->
+  <section class="section service-section" id="service">
+    <div class="container">
+      <div class="section-header">
+        <h2>We'll Build <span class="gradient-text">Your Channel</span></h2>
+        <p>Get your own automated YouTube channel — no video editing skills required</p>
+      </div>
+
+      <div class="service-grid">
+        <div class="service-card">
+          <div class="service-icon">&#127919;</div>
+          <h3>Channel Setup</h3>
+          <p>Niche research, channel creation, branding — logo, banner, thumbnail templates</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">&#9881;</div>
+          <h3>Content Pipeline</h3>
+          <p>Automated topic generation, asset sourcing, video rendering tailored to your niche</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">&#128640;</div>
+          <h3>Upload Automation</h3>
+          <p>Scheduled uploads (3-5/day), SEO optimization, thumbnail generation — all hands-free</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">&#128202;</div>
+          <h3>Analytics Dashboard</h3>
+          <p>Track views, subscribers, engagement across all your content in real time</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">&#128161;</div>
+          <h3>Strategy & Optimization</h3>
+          <p>Performance data feeds into content strategy — double down on what works</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">&#129309;</div>
+          <h3>Ongoing Support</h3>
+          <p>Pipeline maintenance, content updates, troubleshooting — we keep it running</p>
+        </div>
+      </div>
+
+      <div class="proven-niches">
+        <h3>Proven Niches We've Built</h3>
+        <div class="niche-tags">
+          <span class="niche-tag">Historical Footage Restoration — 81K views in 1 month</span>
+          <span class="niche-tag">Coding Tutorials — 34K views, 600 subs</span>
+          <span class="niche-tag">Photo Quiz Games — 15K views, growing fast</span>
+          <span class="niche-tag">Animated Stats Comparisons — 5K views in 4 weeks</span>
+          <span class="niche-tag">Motivational Quotes — 4K views, 343 subs</span>
+          <span class="niche-tag">Dream Pick Games — 900+ views, newest channel</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section contact-section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <h2>Get <span class="gradient-text">Started</span></h2>
+        <p>Ready to launch your automated YouTube channel? Let's talk.</p>
+      </div>
+      <div class="contact-content">
+        <form class="contact-form" id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="niche">What niche are you interested in?</label>
+            <input type="text" id="niche" name="niche" placeholder="e.g., Cooking, Fitness, Finance, History...">
+          </div>
+          <div class="form-group">
+            <label for="message">Tell us about your project</label>
+            <textarea id="message" name="message" rows="4" placeholder="What kind of YouTube channel do you want to build?"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <span class="logo-icon">&#9654;</span>
+          <span>AI YouTube Automation</span>
+        </div>
+        <div class="footer-links">
+          <a href="#channels">Channels</a>
+          <a href="#how-it-works">How It Works</a>
+          <a href="#dashboard">Stats</a>
+          <a href="#service">Services</a>
+        </div>
+        <div class="footer-copy">
+          Built with Claude AI &mdash; &copy; <span id="footerYear">2026</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
